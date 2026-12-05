@@ -38,6 +38,7 @@ This analysis answered four questions:
 ## Files
 - `Geffen_Lisa_DA201_Assignment_Notebook.ipynb`: the full analysis in Python
 - `Geffen_Lisa_DA201_Assignment_Report.pdf`: technical report
+- `Geffen_Lisa_DA201_Assignment_Presentation.pdf`: stakeholder presentation
 - `actual_duration.csv`: NHS appointment duration data
 - `ICB_APR_2026_EN_NC.csv`: ICB names and codes (Office for National Statistics)
 
