@@ -37,7 +37,9 @@ This analysis answered four questions:
 
 ## Files
 - `Geffen_Lisa_DA201_Assignment_Notebook.ipynb`: the full analysis in Python
-- `actual_duration.csv` and the ICB names and codes file: data used in the notebook
+- `Geffen_Lisa_DA201_Assignment_Report.pdf`: technical report
+- `actual_duration.csv`: NHS appointment duration data
+- `ICB_APR_2026_EN_NC.csv`: ICB names and codes (Office for National Statistics)
 
 *Note: `appointments_regional.csv` and `national_categories.xlsx` are not included because they exceed GitHub's 25 MB limit. They are publicly available from NHS England.*
 
