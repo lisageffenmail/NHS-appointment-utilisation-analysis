@@ -30,7 +30,7 @@ This analysis answered four questions:
 - **Longer lead times meant more no-shows:** missed appointments rose from under 2% for same-day bookings to over 8% for bookings made more than 28 days ahead
 
 ## Key chart
-![Missed appointments by booking lead time (%)](missed_appointments_pct_leadtime.pdf)
+![Missed appointments by booking lead time (%)](missed_appointments_pct_leadtime.png)
 
 ## Recommendations
 - Optimise existing resources before expanding capacity
