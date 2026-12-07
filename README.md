@@ -29,6 +29,9 @@ This analysis answered four questions:
 - **Missed appointments stayed high after COVID-19:** they fell below 3% in early 2020, peaked near 5% in late 2021, and were still about 4.5% by mid-2022
 - **Longer lead times meant more no-shows:** missed appointments rose from under 2% for same-day bookings to over 8% for bookings made more than 28 days ahead
 
+## Key chart
+![Missed appointments by booking lead time (%)](missed_appointments_pct_leadtime.png)
+
 ## Recommendations
 - Optimise existing resources before expanding capacity
 - Reduce long booking lead times and strengthen appointment reminders
@@ -41,6 +44,7 @@ This analysis answered four questions:
 - `Geffen_Lisa_DA201_Assignment_Presentation.pdf`: stakeholder presentation
 - `actual_duration.csv`: NHS appointment duration data
 - `ICB_APR_2026_EN_NC.csv`: ICB names and codes (Office for National Statistics)
+- `missed_appointments_pct_leadtime.png`: missed appointment rate by booking lead time
 
 *Note: `appointments_regional.csv` and `national_categories.xlsx` are not included because they exceed GitHub's 25 MB limit. They are publicly available from NHS England.*
 
