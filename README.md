@@ -1,7 +1,7 @@
 # NHS Appointment Utilisation Analysis (January 2020 – June 2022)
 
 **Tools:** Python, Jupyter Notebook, pandas  
-**Context:** LSE Data Analytics Career Accelerator, 2026
+**Context:** LSE Data Analytics Career Accelerator, 2026. Course 2 of 3 (Data Analytics using Python).
 
 ## The business question
 The NHS faces a choice in responding to a growing population: should it expand capacity, or make better use of its existing resources? Missed appointments create significant costs and waste healthcare resources.
